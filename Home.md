@@ -1,6 +1,7 @@
 # Home Wiki Page for Hackmud 'library' Project
 __Created By__: \_meta\_
 
+![https://imgur.com/uufT9cM](https://imgur.com/uufT9cM)
 ## Project Summary:
 Hello! `_meta_` here, and I want to thank you for checking out my Hackmud project Wiki! This is to provide development structure to the 'library' project and enable others (like yourself) to give a hand in helping make this happen.
 
