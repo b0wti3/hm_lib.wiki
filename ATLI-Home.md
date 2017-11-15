@@ -1,4 +1,4 @@
-# AThenaeum LIbrary Project - Home
+# Athenaeum Library Project (ATLI)
 
 ![](https://i.imgur.com/uufT9cM.png)
 
