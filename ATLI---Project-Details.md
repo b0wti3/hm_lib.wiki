@@ -1,4 +1,4 @@
-# Project Details
+# AThenaeum Library Project Details
 Here are the details about the LIBrary Project (LIB).
 
 ## Hackmud Users Connected:
