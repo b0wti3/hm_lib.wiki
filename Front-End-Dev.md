@@ -1,7 +1,7 @@
 # Front End Development
 This section is for the flow of how I want my scripts to interact with users. I preferably want to restrict some of the features to only approved users, and also would like to make them visually appealing to others.
 
-## Possible Feature List:
+## (Current) Possible Feature List:
 * A Lore / Timeline of the Game and User Events
 * List of Best Utility Scripts Currently Available In-Game
   * User-Rated
