@@ -1,13 +1,12 @@
-# Athenaeum Library Project (ATLI)
+# Athenaeum Public Library (APL) Project
 
-![](https://i.imgur.com/uufT9cM.png)
 
 ## __Created By__: _meta_
 
 ## Project Summary:
 Hello! `_meta_` here, and I want to thank you for checking out my Hackmud project Wiki! This is to provide development structure to the 'library' project and enable others (like yourself) to give a hand in helping make this happen.
 
-In the game 'Hackmud', I am building scripts in an effort to produce a service of information serving to other users. It uses both Javascript (modified for the game environment) and a Django database accessible by the scripts in-game.
+In the game 'Hackmud', I am building scripts in an effort to produce a service of information serving to other users. It uses both Javascript (modified for the game environment) and a Mongo database accessible by the scripts in-game.
 
 Some of what I plan on providing are:
 * Game Lore & User Data
