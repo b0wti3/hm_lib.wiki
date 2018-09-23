@@ -8,10 +8,12 @@ Here are the details about the LIBrary Project (LIB).
 * Back End
   * library   - Testing / Function Libraries / Model & Default Storage
   * lib       - Main Content DB
-  * dynix     - Extra Function Library Storage
 
 ## Script Pipeline
 * Planning
+  * ap.l
+  * athenaeum.core
 * Developing
+  * athenaeum.library (Currently athenaeum.desk)
 * Debugging
 * Completed
